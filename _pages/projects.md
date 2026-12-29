@@ -1,4 +1,5 @@
 ---
+published: false # hidden for now: delete this line to show the page
 layout: page
 title: projects
 permalink: /projects/

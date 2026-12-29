@@ -2,14 +2,30 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: Course materials, schedules, and resources for classes taught.
+description: Courses and professional training.
 nav: true
-nav_order: 6
-calendar: true
+nav_order: 3
 ---
 
-This page displays a collection of courses with detailed schedules, materials, and resources. You can organize your courses by years, terms, or topics.
+## National School of Computer Sciences (ENSI)
 
-{% include calendar.liquid calendar_id='test@gmail.com' timezone='Asia/Shanghai' %}
+Assistant Professor since 2018, head of the Artificial Intelligence program since 2025.
 
-{% include courses.liquid %}
+- Machine Learning
+- Deep Learning
+- Generative AI (Research Master's)
+- Artificial Intelligence
+- Database Systems
+
+## SESAME University
+
+- Machine Learning
+- Deep Learning projects
+
+## Professional training
+
+IT trainer since 2021, including generative AI for industry engineers.
+
+## AI governance
+
+Trainer and working group moderator at the North African School on Internet Governance since 2023, on emerging technologies and data protection policy.
